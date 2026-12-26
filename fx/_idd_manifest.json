@@ -144992,6 +144992,66 @@
       "aux": "0x00000000",
       "sha256": "41353ff1b9b781f54c95b0830a03b310ac3501a53dba2d4c2fa224a2adeede22",
       "origin": null
+    },
+    {
+      "index": 8076,
+      "name": "Item/Bomber11",
+      "file": "Item/Bomber11.bin",
+      "mode": "raw",
+      "offset": 0,
+      "size": 2040,
+      "seed": "0x00000000",
+      "aux": "0x00000000",
+      "sha256": "bff804b248224c8386b2c11464d54452d452d407251c089d33683a96238536d8",
+      "origin": null
+    },
+    {
+      "index": 8077,
+      "name": "Item/Bomber12",
+      "file": "Item/Bomber12.bin",
+      "mode": "raw",
+      "offset": 0,
+      "size": 2040,
+      "seed": "0x00000000",
+      "aux": "0x00000000",
+      "sha256": "bff804b248224c8386b2c11464d54452d452d407251c089d33683a96238536d8",
+      "origin": null
+    },
+    {
+      "index": 8078,
+      "name": "Item/Bomber14",
+      "file": "Item/Bomber14.bin",
+      "mode": "raw",
+      "offset": 0,
+      "size": 2450,
+      "seed": "0x00000000",
+      "aux": "0x00000000",
+      "sha256": "c332f995955404ef0a608a1be16f17b3899559dce6ccc825379d2373e2457b68",
+      "origin": null
+    },
+    {
+      "index": 8079,
+      "name": "Item/Bomber17",
+      "file": "Item/Bomber17.bin",
+      "mode": "raw",
+      "offset": 0,
+      "size": 2040,
+      "seed": "0x00000000",
+      "aux": "0x00000000",
+      "sha256": "bff804b248224c8386b2c11464d54452d452d407251c089d33683a96238536d8",
+      "origin": null
+    },
+    {
+      "index": 8080,
+      "name": "Item/Bomber18",
+      "file": "Item/Bomber18.bin",
+      "mode": "raw",
+      "offset": 0,
+      "size": 2286,
+      "seed": "0x00000000",
+      "aux": "0x00000000",
+      "sha256": "75a07dcc4147e82d1eedf7f7181e3a47fd5fa6d3c5b9b54212ddd84cbf7dd5b5",
+      "origin": null
     }
   ]
 }
