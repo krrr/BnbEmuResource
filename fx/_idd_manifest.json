@@ -98080,24 +98080,6 @@
       }
     },
     {
-      "index": 5534,
-      "name": "Shop/S_DlgSelecChar",
-      "file": "Shop/S_DlgSelecChar.bin",
-      "mode": "raw",
-      "offset": 154589223,
-      "size": 7774,
-      "seed": "0x00000000",
-      "aux": "0x00000000",
-      "sha256": "a198a44fe30d596dc207bc0494cd41fdd10fdb1598be9163a63dc4e2ae68f140",
-      "origin": {
-        "offset": 154589223,
-        "size": 7774,
-        "seed": "0x00000000",
-        "aux": "0x00000000",
-        "mode": "raw"
-      }
-    },
-    {
       "index": 5535,
       "name": "Shop/S_DlgSelecCharUp",
       "file": "Shop/S_DlgSelecCharUp.bin",
@@ -144643,6 +144625,18 @@
       "seed": "0x00000000",
       "aux": "0x00000000",
       "sha256": "d2e2f21e6c5cddf3c89fd4e2054581774faf4bbd4d404db6de434db4a15a1ebc",
+      "origin": null
+    },
+    {
+      "index": 8090,
+      "name": "MyInfo/MP_BarSelCha_3x5",
+      "file": "MyInfo/MP_BarSelCha_3x5.bin",
+      "mode": "raw",
+      "offset": 0,
+      "size": 26862,
+      "seed": "0x00000000",
+      "aux": "0x00000000",
+      "sha256": "721b5fc8a4e58bfd81aa68b023368991d073e6a6e61bf6cf99ec72de2dc32a8d",
       "origin": null
     }
   ]
